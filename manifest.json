@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Letterboxd Watchlist Comparator",
+  "version": "0.1",
+  "description": "Find films on everyone's watchlist across up to 4 Letterboxd profiles.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Letterboxd Watchlist Comparator"
+  },
+  "host_permissions": [
+    "https://letterboxd.com/*"
+  ]
+}
